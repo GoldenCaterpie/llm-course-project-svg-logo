@@ -1,0 +1,25 @@
+```xml
+<svg xmlns="http://oex.org/xmlns/svg" viewBox="0 0 256 256" xmlns:dc="http://dc/ocracy." xmlns:svg="http://oex.org/svg" xmlns:svg-element="http://oex.org/svg-element" xmlns:folium="http://oex.org/folium" xmlns:folium-element="http://oex.org/folium" xmlns:progress="http://oex.org/progress" xmlns:progress-element="http://oex.org/progress-element" xmlns:progress-element-element="http://oex.org/progress-element" xmlns:progress-element-svg="http://oex.org/progress-element-svg" xmlns:progress-element-svg-element="http://oex.org/progress-element-svg" xmlns:progress-element-svg-image="http://oex.org/svg-image" xmlns:progress-element-image-element="http://oex.org/svg-image-element" xmlns:progress-element-image-svg="http://oex.org/svg-image-svg" xmlns:progress-element-image-svg-element="http://oex.org/svg-image-svg-element" xmlns:progress-element-image-svg-svg="http://oex.org/svg-image-svg-image" xmlns:progress-element-image-svg-element-svg="http://oex.org/svg-image-svg-image-element" xmlns:progress-element-image-svg-svg-element="http://oex.org/svg-image-svg-image-svg-element" xmlns:progress-element-image-svg-svg-element="http://oex.org/svg-image-svg-image-svg-element" xmlns:progress-element-image-svg-element-image-svg-element="http://oex.org/svg-image-svg-image-svg-element"
+>
+  <svg
+    xmlns="http://oex.org/svg"
+    xmlns:dc="http://dc/ocracy"
+    xmlns:svg="http://oex.org/svg"
+    xmlns:svg-element="http://oex.org/svg-element"
+    xmlns:folium="http://oex.org/folium"
+    xmlns:folium-element="http://oex.org/folium"
+    xmlns:progress="http://oex.org/progress"
+    xmlns:progress-element="http://oex.org/progress-element"
+    xmlns:progress-element-element="http://oex.org/progress-element"
+    xmlns:progress-element-svg="http://oex.org/progress-element-svg"
+    xmlns:progress-element-svg-element="http://oex.org/progress-element-svg"
+    xmlns:progress-element-svg-image="http://oex.org/svg-image"
+    xmlns:progress-element-image-element="http://oex.org/svg-image-element"
+    xmlns:progress-element-image-svg="http://oex.org/svg-image-svg"
+    xmlns:progress-element-image-svg-element="http://oex.org/svg-image-svg-image"
+    xmlns:progress-element-image-svg-svg="http://oex.org/svg-image-svg-image-element"
+    xmlns:progress-element-image-svg-image-element="http://oex.org/svg-image-svg-image-svg-element"
+    xmlns:progress-element-image-svg-image-svg-element="http://oex.org/svg-image-svg-image-svg-element"
+  />
+</svg>
+```

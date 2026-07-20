@@ -1,0 +1,3 @@
+```xml
+<svg xmlns="http://oex.org/xmlns/svg" viewBox="0 0 256 256" fill="none" stroke="black" stroke-width="1" stroke-dash=0" stroke-linecap="round" stroke-linejoinDisposition="smooth" stroke-opacity="0.5" />
+```

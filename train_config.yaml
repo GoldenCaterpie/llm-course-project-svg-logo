@@ -1,0 +1,60 @@
+# V5-C：长度受限数据 + 更低学习率 + 轻度 SVG 根闭合加权
+
+external_plugins:
+  - svg_close_only_plugin.py
+
+model: ./models/gemma-3-270m-it
+check_model: false
+
+dataset: ./analysis/train_len1600.jsonl
+
+tuner_type: lora
+torch_dtype: bfloat16
+
+loss_scale: svg_close_only
+is_binary_loss_scale: false
+
+max_length: 2048
+truncation_strategy: delete
+
+target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+
+lora_rank: 8
+lora_alpha: 8
+lora_dropout: 0.05
+
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: false
+max_grad_norm: 1.0
+
+max_steps: 20
+learning_rate: 0.00002
+lr_scheduler_type: cosine
+warmup_ratio: 0.10
+
+eval_strategy: "no"
+
+save_strategy: steps
+save_steps: 2
+save_total_limit: 10
+
+logging_steps: 1
+report_to: tensorboard
+
+output_dir: ./outputs/gemma3-270m-svg-lora-v5c-close-lr2e-5
+
+dataloader_num_workers: 0
+dataset_num_proc: 0
+load_from_cache_file: false
+
+seed: 42
+data_seed: 42
+
+packing: false
+strict: true
